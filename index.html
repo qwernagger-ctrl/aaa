@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Вход | BazTech</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+  <div class="auth-card">
+    <div class="auth-left">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=800" alt="">
+    </div>
+    <div class="auth-right">
+      <h1 class="logo">BazTech</h1>
+      <h2>Вход в аккаунт</h2>
+      <form id="loginForm">
+        <label>Логин <input type="text" id="username" required></label>
+        <label>Пароль <input type="password" id="password" required></label>
+        <p id="message" class="msg"></p>
+        <button type="submit" class="btn">Войти</button>
+        <p class="muted">Нет аккаунта? <a href="#" id="registerLink">Зарегистрироваться</a></p>
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
